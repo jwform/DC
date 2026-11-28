@@ -543,6 +543,90 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 .h-tag.r{font-size:15px!important;font-weight:800;padding:8px 15px!important;box-shadow:0 0 16px rgba(255,77,94,.55)}
 .h-x{font-size:30px!important}
 </style>
+<style id="resp16">
+@media(max-width:980px){
+.try-grid{grid-template-columns:minmax(0,1fr)!important}
+.try-3d{height:min(52vh,460px)!important;min-height:300px!important;max-height:none!important}
+.try-side{height:auto!important;max-height:none!important;min-height:0!important;display:grid!important;grid-template-columns:1fr 1fr;gap:12px!important}
+.try-top{gap:8px}.try-hint{font-size:clamp(16px,4.4vw,22px)!important}
+.try-ptr span{font-size:13px;padding:6px 10px}
+.tnext{max-width:calc(100% - 24px);white-space:normal}
+.dtl-stage .dtl-vis{height:36vh}
+.try-steps li{white-space:nowrap}
+}
+@media(max-width:560px){.try-side{grid-template-columns:1fr}.pq-img{height:36vh}.pq-img img{object-fit:contain;object-position:center}}
+@media(min-aspect-ratio:21/9){.pq-img img{max-height:90vh}}
+@media(max-height:560px) and (min-width:700px){.pq-stage,.fz-stage{zoom:.85}}
+</style>
+<style id="resp17">
+/* 시나리오: 좁아져도 단계 설명 목록 유지 */
+@media(max-width:980px){
+.scn-ol,.scn-ol.m{display:grid!important;gap:0}
+.scn-ol li{font-size:clamp(12px,3.4vw,16px)!important;padding:clamp(4px,.9vh,8px) 2px!important;gap:10px}
+.scn-ol li:before{width:24px;height:24px;font-size:12px}
+.scn-grid{gap:10px;align-items:start}
+.scn-vw video{max-height:30vh!important}
+.scn-in{padding-top:64px}
+.scn-top{margin-bottom:8px}.scn-hd h3{font-size:clamp(24px,7vw,40px)}
+.scn-tabs button{padding:8px 16px;font-size:15px}
+.scn-hint{display:none}
+}
+/* 체험: 지도·휴대폰이 함께 보이도록 2열 유지 */
+@media(max-width:980px){
+.try-3d{height:min(38vh,360px)!important;min-height:240px!important}
+.try-side{grid-template-columns:1.15fr 1fr!important;grid-template-rows:auto auto;align-items:stretch;gap:10px!important}
+.tmapc{grid-row:1/3;grid-column:1}
+.tmapc svg{height:auto!important;max-height:none}
+.try-side>.tcard:nth-child(2){grid-column:2;grid-row:1}
+.try-side>.tcard:nth-child(3){grid-column:2;grid-row:2}
+.tcard{padding:10px!important}.tc-h b{font-size:14px!important}.tc-h span{font-size:11px!important}
+.tph{padding:8px 10px!important;gap:8px}.tph b{font-size:14px!important}.tph small{font-size:11px!important}
+.tleg{font-size:11px}
+}
+@media(max-width:560px){.try-side{grid-template-columns:1.1fr 1fr!important}}
+/* 디테일: 컨테이너 크기에 비례해 축소 */
+.dtl-vis{container-type:inline-size;overflow:hidden}
+.scr{width:min(560px,92cqw)}
+.dst{font-size:min(54px,8cqw)}
+.sc-cap{font-size:min(18px,3.2cqw);gap:1.6cqw;flex-wrap:nowrap}.sc-cap span{white-space:nowrap;padding:.45em .9em}
+.dp[data-i="1"]{gap:min(22px,3cqw)}
+.call{width:min(200px,30cqw);height:min(200px,30cqw)}
+.call .btn{width:65%;height:65%;border-width:max(3px,.7cqw)}.call .btn svg{width:min(64px,10cqw);height:min(64px,10cqw)}.call .btn{padding:0!important;box-sizing:border-box;aspect-ratio:1;min-width:0}
+.call .rg{width:65%;height:65%}
+.phn{width:min(260px,38cqw);padding:min(14px,2cqw);border-width:max(3px,.8cqw);border-radius:min(26px,4cqw)}
+.pb{font-size:max(9px,min(15px,2.4cqw))}.pb i{width:max(6px,1.5cqw);height:max(6px,1.5cqw)}
+.pc{margin-top:1.4cqw;padding:min(12px,2cqw);border-radius:min(14px,2cqw)}.pc b{font-size:max(11px,min(20px,3.2cqw))}.pc span{font-size:max(9px,min(14px,2.3cqw))}
+.dp[data-i="2"]{gap:min(70px,5cqw)}
+.dtl-t h3{font-size:clamp(26px,min(4.2vw,6.5vh),68px)}
+@media(max-width:980px){.dtl-vis{height:min(40vh,420px)}}
+</style>
+<style id="resp18">
+.try-3d{container-type:inline-size}
+.try-hint{font-size:clamp(12px,min(1.7vw,3.6vw),24px)!important;line-height:1.35}
+.tsel{font-size:min(17px,3.6cqw);padding:.5em 1.1em .5em .6em;gap:.6em;left:min(14px,2.6cqw);top:min(14px,2.6cqw)}.tsel img{width:1.8em;height:1.8em}.tsel span{font-size:.88em}
+.tnext{font-size:min(17px,3.4cqw);padding:.75em 1.6em;right:min(14px,2.6cqw);top:min(14px,2.6cqw);max-width:calc(100% - 20px)}
+.trr{font-size:min(14px,3cqw);padding:.6em 1.1em;left:min(14px,2.6cqw);bottom:min(14px,2.6cqw)}
+.tdrag em{font-size:min(14px,3cqw)}.try-ptr span{font-size:min(15px,3.2cqw)}.tdrop span{font-size:min(15px,3cqw)}
+.tof b{font-size:min(22px,4.6cqw)}.tof small{font-size:min(16px,3.4cqw)}
+.dtl-vis{container-type:size}
+.call{width:min(200px,30cqw,38cqh);height:min(200px,30cqw,38cqh)}
+.dp[data-i="2"]{display:flex;align-items:center;justify-content:center;gap:min(70px,5cqw)}
+.dp[data-i="2"]{flex-wrap:nowrap!important;gap:min(40px,4cqw)!important}
+.phn{width:min(270px,38cqw)!important;min-width:0!important}
+.phn .pc b{font-size:max(11px,min(22px,3.4cqw))!important}
+@media(max-width:1100px){
+ .dp[data-i="2"]{flex-direction:column!important;gap:3cqh!important}
+ .call{width:34cqh;height:34cqh}
+ .phn{width:min(260px,70cqw)!important}
+}
+@media(max-width:700px){
+ .pm-eye,.ce{font-size:11px!important}
+ .dtl-t h3{font-size:clamp(22px,7vw,34px)!important}.dtl-t p{font-size:clamp(13px,3.6vw,16px)!important}
+ .scn-hd h3,.try-hd h3{font-size:clamp(20px,6vw,34px)!important}
+ .fz-l h3{font-size:clamp(26px,8vw,48px)!important}
+}
+@media(max-width:420px){.scn-tabs button{font-size:13px;padding:7px 12px}.scn-ol li{font-size:12px!important}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -768,7 +852,7 @@ function frame(dt){if(!P)return;tt+=dt;if(P.its)P.its.forEach(g=>{const u=g.user
  let dh=((S.hd-S.hcur+540)%360)-180;S.hcur+=dh*Math.min(1,dt*8);P.arrow.rotation.z=S.hcur*Math.PI/180-0;const pu=S.walking?1+Math.sin(tt*9)*.14:1;P.arrow.scale.setScalar(pu);
  press=Math.max(0,press-dt*4);const z=-.0016*Math.sin(Math.min(1,press)*Math.PI);P.call.forEach(m=>{if(/pad|ring|bell/.test(m.name))m.position.z=(m.userData.z0===undefined?(m.userData.z0=m.position.z):m.userData.z0)+z});
  const pt=$('trPtr');let tg=null,tx='';if(S.step===1&&!S.dragging&&!S.touched){tg=P.dial;tx='드래그해서 돌리기'}else if(S.step===2&&S.sel>=0&&!S.called){tg=P.call.find(m=>/bezel/.test(m.name));tx='눌러서 직원 호출'}else if(S.step===4&&S.items.length&&P.price&&P.price.visible&&!S.seenPrice){if(!S.pt0)S.pt0=tt;if(tt-S.pt0>7)S.seenPrice=true;tg=P.price;tx='카메라가 인식해 여기에 금액이 떠요'}
- if(tg){const q=sp(tg);pt.style.transform='translate('+q[0]+'px,'+q[1]+'px)';$('trPtrT').textContent=tx;pt.classList.add('on')}else pt.classList.remove('on');
+ if(tg){const q=sp(tg);pt.style.transform='translate('+q[0]+'px,'+q[1]+'px)';const _t=$('trPtrT');_t.textContent=tx;const _bx=$('try3d'),_bh=_bx.clientHeight,_bw=_bx.clientWidth;_t.style.top=(q[1]>_bh*.55)?'-84px':'56px';_t.style.transform='translateX(-50%)';const _w=_t.offsetWidth/2+8;_t.style.marginLeft=Math.max(-q[0]+_w,Math.min(_bw-q[0]-_w,0))+'px';pt.classList.add('on')}else pt.classList.remove('on');
  if(S.step===3&&P.tray){const R0=A.canvas.getBoundingClientRect(),V0=(P.bc||(P.bc=new THREE.Box3().setFromObject(M).getCenter(new THREE.Vector3()))).clone().project(A.cam);const q=[(V0.x*.5+.5)*R0.width,(-V0.y*.5+.5)*R0.height];const d=$('tdrop');d.style.transform='translate('+q[0]+'px,'+q[1]+'px)';S.dz=q;const g=$('tdrag');if(!S.dg&&S.carry){const R=A.canvas.getBoundingClientRect();g.style.transform='translate('+(R.width-90)+'px,'+(R.height-100)+'px)'}}}
 function callPress(){press=1;if(S.sel<0){const h=$('trHint');h.classList.remove('shake');void h.offsetWidth;h.classList.add('shake');return}
  if(S.called)return;moving&&cancelAnimationFrame(moving);const q0=stand(CORN[S.sel]);cust={...q0};S.walking=false;drawMap();S.called=true;S.step=3;ui();$('mapT').textContent='직원이 호출을 받았어요';ph('call','호출 · '+CORN[S.sel].n+' 코너','손님이 도움을 요청했어요');
