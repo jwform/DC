@@ -159,7 +159,7 @@ class ScenarioLayer {
     });
 
     // post: bloom + the site's black/purple grade
-    const rt = new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, samples: QUALITY.mobile ? 0 : 4 });
+    const rt = new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, samples: QUALITY.mobile ? 0 : 2 }); /* [V3-R1b] MSAA was 4 on desktop */
     const comp = this.composer = new EffectComposer(r, rt); comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h);
     comp.addPass(new RenderPass(city.scene, this.camera));
     this.bloom = new UnrealBloomPass(new THREE.Vector2(w, h), 0.32, 0.6, 0.92); comp.addPass(this.bloom);
